@@ -23,7 +23,7 @@ export function SiteHeader() {
               {n.label}
             </Link>
           ))}
-          <a href="tel:07507490014" className="rounded-full bg-gold-gradient px-5 py-2 text-xs font-semibold uppercase tracking-widest text-primary-foreground shadow-[var(--shadow-gold)]">Order Now</a>
+          <a href="tel:07507490014" className="rounded-full bg-gold-gradient px-5 py-2 text-xs font-semibold uppercase tracking-widest text-primary-foreground shadow-[var(--shadow-gold)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[var(--shadow-gold-lg)]">Order Now</a>
         </nav>
         <button onClick={() => setOpen(!open)} className="md:hidden text-gold" aria-label="Menu">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
