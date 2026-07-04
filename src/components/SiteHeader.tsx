@@ -35,7 +35,7 @@ export function SiteHeader() {
             {nav.map((n) => (
               <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="text-sm uppercase tracking-wider text-muted-foreground">{n.label}</Link>
             ))}
-            <a href="tel:07507490014" className="mt-2 rounded-full bg-gold-gradient px-5 py-2 text-center text-xs font-semibold uppercase tracking-widest text-primary-foreground">Order Now</a>
+            <a href="tel:07507490014" className="mt-2 rounded-full bg-gold-gradient px-5 py-2 text-center text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[var(--shadow-gold-lg)]">Order Now</a>
           </div>
         </div>
       )}
