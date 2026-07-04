@@ -56,7 +56,7 @@ function Home() {
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <a href="https://wa.me/917507490014" target="_blank" rel="noreferrer" className="rounded-full bg-gold-gradient px-8 py-4 text-sm font-semibold uppercase tracking-widest text-primary-foreground shadow-[var(--shadow-gold)] transition-transform hover:scale-[1.02]">Order Now</a>
-            <a href="tel:07507490014" className="rounded-full border border-gold/50 bg-background/40 px-8 py-4 text-sm font-semibold uppercase tracking-widest text-gold backdrop-blur transition-colors hover:bg-gold/10">Call to Book</a>
+            <a href="tel:07507490014" className="rounded-full border border-gold/50 bg-background/40 px-8 py-4 text-sm font-semibold uppercase tracking-widest text-gold backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:bg-gold/10 hover:shadow-[var(--shadow-gold-lg)]">Call to Book</a>
           </div>
           <div className="mt-14 flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-muted-foreground">
             <span className="h-px w-10 bg-gold/50"/> Legendary since day one <span className="h-px w-10 bg-gold/50"/>
